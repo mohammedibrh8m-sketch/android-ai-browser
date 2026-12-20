@@ -1,0 +1,3 @@
+-keep class com.mohammedibrahim.ai.browser.AgentAccessibilityService { *; }
+-keep class androidx.room.** { *; }
+-dontwarn org.json.**

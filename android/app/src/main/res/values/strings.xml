@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mohammed Ibrahim AI</string>
+    <string name="tagline">Understands before it acts</string>
+    <string name="accessibility_description">Lets Mohammed Ibrahim AI read the text and buttons shown in Google Chrome (only Chrome) so it can understand a task and perform permitted steps. It never reads other apps, passwords or keystrokes.</string>
+
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_tasks">Tasks</string>
+    <string name="tab_evidence">Evidence</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="start_agent">Start Agent</string>
+    <string name="stop_agent">Stop Agent</string>
+    <string name="agent_running">Agent running</string>
+    <string name="agent_idle">Agent idle</string>
+
+    <string name="status_chrome">Chrome</string>
+    <string name="status_accessibility">Page access</string>
+    <string name="status_evidence">Evidence permission</string>
+    <string name="status_ai">AI brain</string>
+    <string name="installed">Installed</string>
+    <string name="not_installed">Not installed</string>
+    <string name="connected">Connected</string>
+    <string name="not_connected">Not connected</string>
+    <string name="ready">Ready</string>
+    <string name="not_granted">Not granted</string>
+    <string name="ai_local">On-device rules</string>
+    <string name="ai_cloud">Cloud LLM + rules</string>
+
+    <string name="current_task">Current task</string>
+    <string name="no_current_task">No task is running</string>
+    <string name="ai_thinking">AI thinking</string>
+    <string name="verification">Verification</string>
+    <string name="no_verification">Nothing verified yet</string>
+    <string name="completed_tasks">Completed</string>
+    <string name="failed_tasks">Failed / stopped</string>
+    <string name="evidence_gallery">Evidence gallery</string>
+    <string name="no_evidence">No screenshots yet. A screenshot is taken only after a task is verified as completed.</string>
+    <string name="task_history">Task history</string>
+    <string name="no_tasks">No tasks yet</string>
+    <string name="queue_empty">The queue is empty. Add a task or read the instructions from Chrome.</string>
+
+    <string name="enable_accessibility">Enable page access</string>
+    <string name="open_chrome">Open Chrome</string>
+    <string name="grant_evidence">Grant evidence permission</string>
+    <string name="add_task">Add task</string>
+    <string name="task_hint">Paste the task instructions</string>
+    <string name="add">Add</string>
+    <string name="read_from_page">Read instructions from Chrome</string>
+    <string name="read_failed">Could not read the page. Enable page access and open the task in Chrome.</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="section_ai">AI provider (optional)</string>
+    <string name="api_base_url">API base URL (OpenAI-compatible)</string>
+    <string name="api_key">API key (stored encrypted)</string>
+    <string name="model">Model</string>
+    <string name="allow_page_to_ai">Send task and page text to the AI provider</string>
+    <string name="allow_page_to_ai_desc">Off by default. When off, the agent uses only on-device rules and never uploads task or page content.</string>
+    <string name="strict_verification">Strict verification</string>
+    <string name="strict_verification_desc">Require explicit success text on the page before reporting success and taking the screenshot.</string>
+    <string name="section_agent">Agent</string>
+    <string name="max_steps">Maximum steps per task</string>
+    <string name="start_url">Start URL (optional)</string>
+    <string name="section_label">Section to open</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="privacy_note">Screenshots and history are stored only inside the app\'s private storage. The agent refuses tasks that ask for likes, follows, subscriptions, views, comments, reviews or timed page-visit traffic.</string>
+
+    <string name="status_QUEUED">Queued</string>
+    <string name="status_ANALYZING">Analyzing</string>
+    <string name="status_RUNNING">Running</string>
+    <string name="status_VERIFYING">Verifying</string>
+    <string name="status_COMPLETED">Completed</string>
+    <string name="status_COMPLETED_NO_EVIDENCE">Completed (no screenshot)</string>
+    <string name="status_FAILED">Failed</string>
+    <string name="status_BLOCKED_POLICY">Blocked by policy</string>
+    <string name="status_NEEDS_USER">Needs your help</string>
+    <string name="status_CANCELLED">Cancelled</string>
+
+    <string name="phase_IDLE">Idle</string>
+    <string name="phase_PRECHECK">Checking prerequisites</string>
+    <string name="phase_UNDERSTANDING">Understanding the task</string>
+    <string name="phase_READING">Reading the page</string>
+    <string name="phase_PLANNING">Choosing the next step</string>
+    <string name="phase_ACTING">Performing a step</string>
+    <string name="phase_WAITING">Waiting for the page</string>
+    <string name="phase_VERIFYING">Verifying the result</string>
+    <string name="phase_REQUESTING_EVIDENCE">Waiting for evidence permission</string>
+    <string name="phase_CAPTURING">Capturing final screenshot</string>
+    <string name="phase_NEEDS_USER">Waiting for you</string>
+
+    <string name="verdict_VERIFIED">Verified</string>
+    <string name="verdict_FAILED">Not completed</string>
+    <string name="verdict_INCONCLUSIVE">Inconclusive</string>
+
+    <string name="original_task">Original task</string>
+    <string name="interpretation">AI interpretation</string>
+    <string name="error_info">Problem</string>
+    <string name="step_log">Execution history</string>
+    <string name="completed_at">Completed at</string>
+
+    <string name="notif_agent_title">Agent is working</string>
+    <string name="notif_agent_text">Tap to open the dashboard</string>
+    <string name="notif_capture_title">Evidence permission is active</string>
+    <string name="notif_capture_text">No screen content is recorded. A single screenshot is taken only after a verified task.</string>
+    <string name="notif_grant_title">Evidence permission needed</string>
+    <string name="notif_grant_text">Tap to allow ONE screenshot of the completed task.</string>
+</resources>

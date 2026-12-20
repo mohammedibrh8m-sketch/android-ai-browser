@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">محمد إبراهيم AI</string>
+    <string name="tagline">يفهم قبل أن يتصرف</string>
+    <string name="accessibility_description">يسمح لتطبيق محمد إبراهيم AI بقراءة النصوص والأزرار الظاهرة في Google Chrome فقط لفهم المهمة وتنفيذ الخطوات المسموحة. لا يقرأ التطبيقات الأخرى ولا كلمات المرور ولا ما تكتبه على لوحة المفاتيح.</string>
+
+    <string name="tab_dashboard">الرئيسية</string>
+    <string name="tab_tasks">المهام</string>
+    <string name="tab_evidence">الأدلة</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <string name="start_agent">تشغيل الوكيل</string>
+    <string name="stop_agent">إيقاف الوكيل</string>
+    <string name="agent_running">الوكيل يعمل</string>
+    <string name="agent_idle">الوكيل متوقف</string>
+
+    <string name="status_chrome">Chrome</string>
+    <string name="status_accessibility">الوصول للصفحة</string>
+    <string name="status_evidence">إذن الدليل</string>
+    <string name="status_ai">العقل الذكي</string>
+    <string name="installed">مثبّت</string>
+    <string name="not_installed">غير مثبّت</string>
+    <string name="connected">متصل</string>
+    <string name="not_connected">غير متصل</string>
+    <string name="ready">جاهز</string>
+    <string name="not_granted">غير ممنوح</string>
+    <string name="ai_local">قواعد على الجهاز</string>
+    <string name="ai_cloud">نموذج سحابي + قواعد</string>
+
+    <string name="current_task">المهمة الحالية</string>
+    <string name="no_current_task">لا توجد مهمة قيد التنفيذ</string>
+    <string name="ai_thinking">تفكير الذكاء الاصطناعي</string>
+    <string name="verification">التحقق</string>
+    <string name="no_verification">لم يتم التحقق من شيء بعد</string>
+    <string name="completed_tasks">مكتملة</string>
+    <string name="failed_tasks">فاشلة / متوقفة</string>
+    <string name="evidence_gallery">معرض الأدلة</string>
+    <string name="no_evidence">لا توجد لقطات بعد. تُلتقط لقطة الشاشة فقط بعد التحقق من اكتمال المهمة.</string>
+    <string name="task_history">سجل المهام</string>
+    <string name="no_tasks">لا توجد مهام بعد</string>
+    <string name="queue_empty">قائمة الانتظار فارغة. أضف مهمة أو اقرأ التعليمات من Chrome.</string>
+
+    <string name="enable_accessibility">تفعيل الوصول للصفحة</string>
+    <string name="open_chrome">فتح Chrome</string>
+    <string name="grant_evidence">منح إذن الدليل</string>
+    <string name="add_task">إضافة مهمة</string>
+    <string name="task_hint">الصق تعليمات المهمة</string>
+    <string name="add">إضافة</string>
+    <string name="read_from_page">قراءة التعليمات من Chrome</string>
+    <string name="read_failed">تعذّرت قراءة الصفحة. فعّل الوصول للصفحة وافتح المهمة في Chrome.</string>
+    <string name="delete">حذف</string>
+    <string name="close">إغلاق</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="lang_system">النظام</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="section_ai">مزوّد الذكاء الاصطناعي (اختياري)</string>
+    <string name="api_base_url">عنوان API (متوافق مع OpenAI)</string>
+    <string name="api_key">مفتاح API (يُخزَّن مشفّراً)</string>
+    <string name="model">النموذج</string>
+    <string name="allow_page_to_ai">إرسال نص المهمة والصفحة إلى مزوّد الذكاء الاصطناعي</string>
+    <string name="allow_page_to_ai_desc">متوقف افتراضياً. عند إيقافه يعتمد الوكيل على قواعد الجهاز فقط ولا يرفع أي محتوى.</string>
+    <string name="strict_verification">تحقق صارم</string>
+    <string name="strict_verification_desc">يشترط ظهور نص نجاح صريح في الصفحة قبل إعلان النجاح والتقاط الصورة.</string>
+    <string name="section_agent">الوكيل</string>
+    <string name="max_steps">أقصى عدد خطوات لكل مهمة</string>
+    <string name="start_url">رابط البداية (اختياري)</string>
+    <string name="section_label">القسم المطلوب فتحه</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="privacy_note">تُحفظ اللقطات والسجل داخل التخزين الخاص بالتطبيق فقط. يرفض الوكيل المهام التي تطلب إعجابات أو متابعات أو اشتراكات أو مشاهدات أو تعليقات أو تقييمات أو زيارات صفحات بمدة محددة.</string>
+
+    <string name="status_QUEUED">في الانتظار</string>
+    <string name="status_ANALYZING">قيد التحليل</string>
+    <string name="status_RUNNING">قيد التنفيذ</string>
+    <string name="status_VERIFYING">قيد التحقق</string>
+    <string name="status_COMPLETED">مكتملة</string>
+    <string name="status_COMPLETED_NO_EVIDENCE">مكتملة (بدون لقطة)</string>
+    <string name="status_FAILED">فشلت</string>
+    <string name="status_BLOCKED_POLICY">محظورة بالسياسة</string>
+    <string name="status_NEEDS_USER">تحتاج مساعدتك</string>
+    <string name="status_CANCELLED">أُلغيت</string>
+
+    <string name="phase_IDLE">خامل</string>
+    <string name="phase_PRECHECK">فحص المتطلبات</string>
+    <string name="phase_UNDERSTANDING">فهم المهمة</string>
+    <string name="phase_READING">قراءة الصفحة</string>
+    <string name="phase_PLANNING">اختيار الخطوة التالية</string>
+    <string name="phase_ACTING">تنفيذ خطوة</string>
+    <string name="phase_WAITING">انتظار الصفحة</string>
+    <string name="phase_VERIFYING">التحقق من النتيجة</string>
+    <string name="phase_REQUESTING_EVIDENCE">بانتظار إذن الدليل</string>
+    <string name="phase_CAPTURING">التقاط اللقطة النهائية</string>
+    <string name="phase_NEEDS_USER">بانتظارك</string>
+
+    <string name="verdict_VERIFIED">تم التحقق</string>
+    <string name="verdict_FAILED">لم تكتمل</string>
+    <string name="verdict_INCONCLUSIVE">غير حاسم</string>
+
+    <string name="original_task">المهمة الأصلية</string>
+    <string name="interpretation">فهم الذكاء الاصطناعي</string>
+    <string name="error_info">المشكلة</string>
+    <string name="step_log">سجل التنفيذ</string>
+    <string name="completed_at">وقت الإكمال</string>
+
+    <string name="notif_agent_title">الوكيل يعمل</string>
+    <string name="notif_agent_text">اضغط لفتح لوحة التحكم</string>
+    <string name="notif_capture_title">إذن الدليل نشط</string>
+    <string name="notif_capture_text">لا يتم تسجيل أي محتوى. تُلتقط لقطة واحدة فقط بعد مهمة تم التحقق منها.</string>
+    <string name="notif_grant_title">مطلوب إذن الدليل</string>
+    <string name="notif_grant_text">اضغط للسماح بلقطة واحدة للمهمة المكتملة.</string>
+</resources>
